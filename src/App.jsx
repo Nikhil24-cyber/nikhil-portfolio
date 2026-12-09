@@ -1,4 +1,3 @@
-
 import "./App.css";
 import {
   ArrowDown,
@@ -103,7 +102,7 @@ const experiences = [
   {
     date: "2026 — PRESENT",
     role: "Full Stack Java Trainee",
-    company: "Naresh IT",
+    company: "Naresh i Technologies",
     description:
       "Currently developing practical skills in Core Java, OOP, JDBC, SQL, Spring Boot, REST APIs and full-stack application development.",
   },
@@ -148,6 +147,16 @@ function Header({ dark, setDark }) {
             {label}
           </a>
         ))}
+
+        <a
+          href={RESUME}
+          target="_blank"
+          rel="noreferrer"
+          onClick={() => setMenuOpen(false)}
+        >
+          Resume <ArrowUpRight size={15} />
+        </a>
+
         <a
           className="nav-contact"
           href="#contact"
@@ -187,6 +196,7 @@ function Hero() {
           <span className="availability-dot" />
           OPEN TO LEARNING & OPPORTUNITIES
         </span>
+
         <span className="hero-location">
           <MapPin size={14} /> SHRIRAMPUR, INDIA
         </span>
@@ -213,18 +223,40 @@ function Hero() {
             <a href="#projects" className="button button-dark">
               Explore my work <ArrowRight size={17} />
             </a>
+
+            <a
+              href={RESUME}
+              className="button button-light"
+              target="_blank"
+              rel="noreferrer"
+            >
+              <BookOpen size={17} /> View Resume
+            </a>
+
             <a href={RESUME} className="button button-light" download>
               <Download size={17} /> Download Resume
             </a>
           </div>
 
           <div className="hero-socials">
-            <a href={GITHUB} target="_blank" rel="noreferrer" aria-label="GitHub">
+            <a
+              href={GITHUB}
+              target="_blank"
+              rel="noreferrer"
+              aria-label="GitHub"
+            >
               <Code2 size={18} />
             </a>
-            <a href={LINKEDIN} target="_blank" rel="noreferrer" aria-label="LinkedIn">
+
+            <a
+              href={LINKEDIN}
+              target="_blank"
+              rel="noreferrer"
+              aria-label="LinkedIn"
+            >
               <span className="linkedin-icon">in</span>
             </a>
+
             <a href={`mailto:${EMAIL}`} aria-label="Email">
               <Mail size={18} />
             </a>
@@ -238,25 +270,42 @@ function Hero() {
 
           <div className="code-card">
             <div className="code-card-header">
-              <div className="window-dots"><i /><i /><i /></div>
+              <div className="window-dots">
+                <i />
+                <i />
+                <i />
+              </div>
               <span>developer.js</span>
               <span className="code-language">JS</span>
             </div>
 
             <div className="code-content">
-              <p><span className="code-purple">const</span> developer = {"{"}</p>
-              <p className="code-indent">name: <span className="code-green">"Nikhil"</span>,</p>
-              <p className="code-indent">role: <span className="code-green">"Full Stack Developer"</span>,</p>
-              <p className="code-indent">passion: <span className="code-green">"Building things"</span>,</p>
-              <p className="code-indent">learning: <span className="code-green">true</span>,</p>
+              <p>
+                <span className="code-purple">const</span> developer = {"{"}
+              </p>
+              <p className="code-indent">
+                name: <span className="code-green">"Nikhil"</span>,
+              </p>
+              <p className="code-indent">
+                role: <span className="code-green">"Full Stack Developer"</span>,
+              </p>
+              <p className="code-indent">
+                passion: <span className="code-green">"Building things"</span>,
+              </p>
+              <p className="code-indent">
+                learning: <span className="code-green">true</span>,
+              </p>
               <p>{"}"}</p>
-              <p className="code-comment">// Always building something new.</p>
+              <p className="code-comment">
+                // Always building something new.
+              </p>
             </div>
           </div>
 
           <div className="floating-tag tag-top">
             <Code2 size={15} /> Java Developer
           </div>
+
           <div className="floating-tag tag-bottom">
             <Sparkles size={15} /> Curious by nature
           </div>
@@ -280,37 +329,68 @@ function ProjectVisual({ type }) {
   const visuals = {
     nexnb: (
       <div className="visual-nexnb">
-        <div className="visual-ai-icon"><Sparkles size={30} /></div>
-        <div className="visual-ai-lines"><span /><span /><span /></div>
+        <div className="visual-ai-icon">
+          <Sparkles size={30} />
+        </div>
+        <div className="visual-ai-lines">
+          <span />
+          <span />
+          <span />
+        </div>
         <div className="visual-ai-input">
           <span>Ask something...</span>
           <ArrowUpRight size={16} />
         </div>
       </div>
     ),
+
     nexflow: (
       <div className="visual-flow">
-        <div className="flow-node"><Layers3 size={19} /><span>Trigger</span></div>
+        <div className="flow-node">
+          <Layers3 size={19} />
+          <span>Trigger</span>
+        </div>
         <div className="flow-line" />
-        <div className="flow-node"><Code2 size={19} /><span>Process</span></div>
+        <div className="flow-node">
+          <Code2 size={19} />
+          <span>Process</span>
+        </div>
         <div className="flow-line" />
-        <div className="flow-node"><Database size={19} /><span>Output</span></div>
+        <div className="flow-node">
+          <Database size={19} />
+          <span>Output</span>
+        </div>
       </div>
     ),
+
     exam: (
       <div className="visual-exam">
-        <div className="exam-top"><span>EXAM-X</span><span>EXAM PORTAL</span></div>
-        <div className="exam-question">Your next challenge starts here.</div>
+        <div className="exam-top">
+          <span>EXAM-X</span>
+          <span>EXAM PORTAL</span>
+        </div>
+        <div className="exam-question">
+          Your next challenge starts here.
+        </div>
         <div className="exam-option">A. Learn and grow</div>
         <div className="exam-option">B. Test your knowledge</div>
-        <div className="exam-progress"><span /></div>
+        <div className="exam-progress">
+          <span />
+        </div>
       </div>
     ),
+
     movie: (
       <div className="visual-movie">
-        <div className="movie-poster poster-one"><Sparkles size={23} /></div>
-        <div className="movie-poster poster-two"><Globe size={23} /></div>
-        <div className="movie-poster poster-three"><Layers3 size={23} /></div>
+        <div className="movie-poster poster-one">
+          <Sparkles size={23} />
+        </div>
+        <div className="movie-poster poster-two">
+          <Globe size={23} />
+        </div>
+        <div className="movie-poster poster-three">
+          <Layers3 size={23} />
+        </div>
         <div className="movie-label">PICKED FOR YOU</div>
       </div>
     ),
@@ -323,6 +403,7 @@ function Projects() {
   const [filter, setFilter] = useState("ALL");
 
   const filters = ["ALL", "FULL STACK", "AI", "PYTHON"];
+
   const filteredProjects =
     filter === "ALL"
       ? projects
@@ -333,9 +414,17 @@ function Projects() {
       <div className="section-heading">
         <div>
           <p className="eyebrow">SELECTED WORK / 2025 — 2026</p>
-          <h2>Things I've <span>built.</span></h2>
+          <h2>
+            Things I've <span>built.</span>
+          </h2>
         </div>
-        <a href={GITHUB} target="_blank" rel="noreferrer" className="text-link">
+
+        <a
+          href={GITHUB}
+          target="_blank"
+          rel="noreferrer"
+          className="text-link"
+        >
           All repositories <ArrowUpRight size={17} />
         </a>
       </div>
@@ -344,7 +433,9 @@ function Projects() {
         {filters.map((item) => (
           <button
             key={item}
-            className={filter === item ? "filter-button active" : "filter-button"}
+            className={
+              filter === item ? "filter-button active" : "filter-button"
+            }
             onClick={() => setFilter(item)}
           >
             {item}
@@ -362,19 +453,26 @@ function Projects() {
               className="project-card-link"
             >
               <ProjectVisual type={project.visual} />
+
               <div className="project-info">
                 <div className="project-meta">
                   <span>{project.category}</span>
                   <span>{project.number} / 04</span>
                 </div>
+
                 <div className="project-title-row">
                   <h3>{project.name}</h3>
                   <ArrowUpRight size={21} />
                 </div>
+
                 <p>{project.description}</p>
+
                 <div className="project-stack">
-                  {project.stack.map((item) => <span key={item}>{item}</span>)}
+                  {project.stack.map((item) => (
+                    <span key={item}>{item}</span>
+                  ))}
                 </div>
+
                 <div className="project-status">{project.status}</div>
               </div>
             </a>
@@ -391,6 +489,7 @@ function About() {
       <div className="container about-grid">
         <div className="about-heading reveal">
           <p className="eyebrow">A LITTLE ABOUT ME</p>
+
           <h2>
             Developer.
             <br />
@@ -405,11 +504,13 @@ function About() {
             I am a computer engineering student who loves building things
             that live on the internet.
           </p>
+
           <p>
             My journey started with curiosity about how websites and
             applications work. That curiosity turned into a passion for
             software development, problem solving and learning new technologies.
           </p>
+
           <p>
             I enjoy working across the stack, from creating clean user
             interfaces to developing backend logic and connecting databases.
@@ -422,10 +523,12 @@ function About() {
               <span className="fact-number">2026</span>
               <span className="fact-label">Graduation target</span>
             </div>
+
             <div>
               <span className="fact-number">7.8</span>
               <span className="fact-label">CGPA</span>
             </div>
+
             <div>
               <span className="fact-number">04</span>
               <span className="fact-label">Featured projects</span>
@@ -443,8 +546,11 @@ function Skills() {
       <div className="section-heading">
         <div>
           <p className="eyebrow">MY TOOLKIT</p>
-          <h2>Technologies I <span>work with.</span></h2>
+          <h2>
+            Technologies I <span>work with.</span>
+          </h2>
         </div>
+
         <p className="heading-description">
           Technologies and tools I use to turn ideas into working products.
         </p>
@@ -453,12 +559,19 @@ function Skills() {
       <div className="skills-grid">
         {skills.map((skill) => {
           const Icon = skill.icon;
+
           return (
             <div className="skill-card reveal" key={skill.title}>
-              <div className="skill-icon"><Icon size={21} /></div>
+              <div className="skill-icon">
+                <Icon size={21} />
+              </div>
+
               <h3>{skill.title}</h3>
+
               <div className="skill-items">
-                {skill.items.map((item) => <span key={item}>{item}</span>)}
+                {skill.items.map((item) => (
+                  <span key={item}>{item}</span>
+                ))}
               </div>
             </div>
           );
@@ -475,7 +588,9 @@ function Experience() {
         <div className="section-heading">
           <div>
             <p className="eyebrow">THE JOURNEY SO FAR</p>
-            <h2>Experience &amp; <span>education.</span></h2>
+            <h2>
+              Experience &amp; <span>education.</span>
+            </h2>
           </div>
         </div>
 
@@ -485,6 +600,7 @@ function Experience() {
               <BriefcaseBusiness size={19} />
               <h3>Experience</h3>
             </div>
+
             {experiences.map((item) => (
               <div className="timeline-item" key={item.role}>
                 <span className="timeline-date">{item.date}</span>
@@ -500,15 +616,19 @@ function Experience() {
               <GraduationCap size={20} />
               <h3>Education</h3>
             </div>
+
             <div className="timeline-item">
               <span className="timeline-date">EXPECTED 2026</span>
               <h4>Diploma in Computer Engineering</h4>
+
               <p className="timeline-company">
                 Ashok Institute of Engineering &amp; Technology, Polytechnic
               </p>
+
               <p className="timeline-description">
                 Savitribai Phule Pune University
               </p>
+
               <span className="education-score">CGPA 7.8</span>
             </div>
           </div>
@@ -524,10 +644,14 @@ function Learning() {
       <div className="section-heading">
         <div>
           <p className="eyebrow">ALWAYS IMPROVING</p>
-          <h2>Currently <span>learning.</span></h2>
+          <h2>
+            Currently <span>learning.</span>
+          </h2>
         </div>
+
         <p className="heading-description">
-          Building stronger foundations and exploring technologies through practice.
+          Building stronger foundations and exploring technologies through
+          practice.
         </p>
       </div>
 
@@ -550,14 +674,22 @@ function Contact() {
     <section className="contact-section container" id="contact">
       <div className="contact-box">
         <p className="eyebrow">HAVE A PROJECT IN MIND?</p>
-        <h2>Let's build<br />something <span>great.</span></h2>
+
+        <h2>
+          Let's build
+          <br />
+          something <span>great.</span>
+        </h2>
+
         <p className="contact-description">
           I'm interested in learning, collaborating and exploring
           opportunities. Let's connect.
         </p>
+
         <a href={`mailto:${EMAIL}`} className="button button-white">
           Say hello <ArrowUpRight size={18} />
         </a>
+
         <div className="contact-decoration">N.</div>
       </div>
     </section>
@@ -575,15 +707,37 @@ function Footer() {
       <p>Designed &amp; built with care. © {new Date().getFullYear()}</p>
 
       <div className="footer-links">
-        <a href={GITHUB} target="_blank" rel="noreferrer" aria-label="GitHub">
+        <a
+          href={GITHUB}
+          target="_blank"
+          rel="noreferrer"
+          aria-label="GitHub"
+        >
           <Code2 size={18} />
         </a>
-        <a href={LINKEDIN} target="_blank" rel="noreferrer" aria-label="LinkedIn">
+
+        <a
+          href={LINKEDIN}
+          target="_blank"
+          rel="noreferrer"
+          aria-label="LinkedIn"
+        >
           <span className="linkedin-icon">in</span>
         </a>
+
         <a href={`mailto:${EMAIL}`} aria-label="Email">
           <Mail size={18} />
         </a>
+
+        <a
+          href={RESUME}
+          target="_blank"
+          rel="noreferrer"
+          aria-label="View resume"
+        >
+          <BookOpen size={18} />
+        </a>
+
         <a href={RESUME} download aria-label="Download resume">
           <Download size={18} />
         </a>
@@ -596,6 +750,7 @@ export default function App() {
   const [dark, setDark] = useState(
     () => localStorage.getItem("portfolio-theme") === "dark"
   );
+
   const [scrollProgress, setScrollProgress] = useState(0);
   const [showTop, setShowTop] = useState(false);
 
@@ -608,6 +763,7 @@ export default function App() {
     const updateScroll = () => {
       const scrollable =
         document.documentElement.scrollHeight - window.innerHeight;
+
       const progress = scrollable > 0 ? window.scrollY / scrollable : 0;
 
       setScrollProgress(progress * 100);
@@ -642,7 +798,11 @@ export default function App() {
 
   return (
     <div className="app-shell">
-      <div className="scroll-progress" style={{ width: `${scrollProgress}%` }} />
+      <div
+        className="scroll-progress"
+        style={{ width: `${scrollProgress}%` }}
+      />
+
       <Header dark={dark} setDark={setDark} />
 
       <main>
